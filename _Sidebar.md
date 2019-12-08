@@ -1,2 +1,2 @@
-Home
-Getting Started
+* [Home](Home)
+* [Another Page](Another)
